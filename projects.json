@@ -1,5 +1,15 @@
 [
   {
+    "slug": "grey-cat-kit",
+    "page": "kitguide.html",
+    "title": "Grey Cat (3D-printed kit)",
+    "blurb": "Smooth custom pieces that click together with pins, just like the picture. Big eyes, brows and a kitty smile.",
+    "pieces": 53,
+    "size": "14 cm tall",
+    "level": "3D print + build",
+    "added": "2026-11-30"
+  },
+  {
     "slug": "grey-cat",
     "title": "Grey Cat",
     "blurb": "A sitting kitty with big eyes, a pink nose and a curly tail.",

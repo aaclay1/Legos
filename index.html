@@ -36,7 +36,7 @@ h2{font-size:28px;margin:0 0 18px}
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const g=document.getElementById('grid');
 let list=[];try{list=await (await fetch('projects.json')).json()}catch(e){g.innerHTML='<p>Could not load the project list.</p>';return}
-g.innerHTML=list.map(p=>{const s=String(p.slug).replace(/[^a-z0-9-]/gi,'');return `<a class="card" href="guide.html?p=${s}">
+g.innerHTML=list.map(p=>{const s=String(p.slug).replace(/[^a-z0-9-]/gi,'');const pg=p.page==='kitguide.html'?'kitguide.html':'guide.html';return `<a class="card" href="${pg}?p=${s}">
 <img src="projects/${s}/thumb.png" alt="${esc(p.title)} model">
 <div class="body"><h3>${esc(p.title)}</h3><p>${esc(p.blurb)}</p>
 <div class="tags"><span>${p.pieces|0} pieces</span><span>${esc(p.size)}</span><span>${esc(p.level)}</span></div><span class="go">Build it &rarr;</span></div></a>`}).join('')

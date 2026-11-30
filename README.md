@@ -27,3 +27,4 @@ Hosted on Hostinger at legos.claysites.com, deployed from this repo. The pages l
 |---|---|---|
 | Grey Cat | 611 | 2026-11-30 |
 | Brown Cat | 687 | 2026-11-30 |
+| Grey Cat (3D-printed kit) | 46 + 7 inserts + 70 pins | 2026-11-30 |

@@ -1,0 +1,140 @@
+{
+ "title": "Grey Cat (3D-printed kit)",
+ "steps": [
+  {
+   "n": 1,
+   "img": "steps/step1.png",
+   "pieces": [
+    "1-01",
+    "1-02",
+    "1-03",
+    "1-04",
+    "1-05"
+   ],
+   "tip": "Start with the 4 feet (and the piece that goes with them). Stand them on the table, studs facing forward."
+  },
+  {
+   "n": 2,
+   "img": "steps/step2.png",
+   "pieces": [
+    "2-01",
+    "2-02",
+    "2-03",
+    "2-04",
+    "2-05",
+    "2-06"
+   ],
+   "tip": "Push a pin into every hole on top of the last layer, then press these yellow pieces on. Match the numbers on the pieces."
+  },
+  {
+   "n": 3,
+   "img": "steps/step3.png",
+   "pieces": [
+    "3-01",
+    "3-02",
+    "3-03",
+    "3-04",
+    "3-05",
+    "3-06"
+   ],
+   "tip": "Push a pin into every hole on top of the last layer, then press these yellow pieces on. Match the numbers on the pieces."
+  },
+  {
+   "n": 4,
+   "img": "steps/step4.png",
+   "pieces": [
+    "4-01",
+    "4-02",
+    "4-03",
+    "4-04",
+    "4-05"
+   ],
+   "tip": "Push a pin into every hole on top of the last layer, then press these yellow pieces on. Match the numbers on the pieces."
+  },
+  {
+   "n": 5,
+   "img": "steps/step5.png",
+   "pieces": [
+    "5-01",
+    "5-02",
+    "5-03",
+    "5-04",
+    "5-05",
+    "5-06"
+   ],
+   "tip": "Push a pin into every hole on top of the last layer, then press these yellow pieces on. Match the numbers on the pieces."
+  },
+  {
+   "n": 6,
+   "img": "steps/step6.png",
+   "pieces": [
+    "6-01",
+    "6-02",
+    "6-03",
+    "6-04",
+    "6-05",
+    "6-06",
+    "6-07",
+    "6-08",
+    "6-09"
+   ],
+   "tip": "Push a pin into every hole on top of the last layer, then press these yellow pieces on. Match the numbers on the pieces."
+  },
+  {
+   "n": 7,
+   "img": "steps/step7.png",
+   "pieces": [
+    "7-01",
+    "7-02",
+    "7-03",
+    "7-04",
+    "7-05",
+    "7-06"
+   ],
+   "tip": "Push a pin into every hole on top of the last layer, then press these yellow pieces on. Match the numbers on the pieces."
+  },
+  {
+   "n": 8,
+   "img": "steps/step8.png",
+   "pieces": [
+    "8-01",
+    "8-02",
+    "8-03"
+   ],
+   "tip": "Push a pin into every hole on top of the last layer, then press these yellow pieces on. Match the numbers on the pieces."
+  },
+  {
+   "n": 9,
+   "img": "steps/step9.png",
+   "pieces": [
+    "eyes",
+    "shine dots",
+    "brows",
+    "mouth"
+   ],
+   "tip": "Push the white shine dots into the black eyes first, then press the eyes into the round sockets. Press in the brows and the mouth."
+  }
+ ],
+ "plates": [
+  "Plates 1-2: grey body pieces (46)",
+  "Plate 3: black eyes (2)",
+  "Plate 4: white shine dots (2)",
+  "Plate 5: dark grey brows and mouth (3)",
+  "Plate 6: pins (58 big + 12 small, any colour)"
+ ],
+ "downloads": [
+  [
+   "Grey_Cat_Kit_Kobra3.3mf",
+   "Print file for Anycubic Slicer Next (everything, on 6 plates)"
+  ],
+  [
+   "grey-cat-kit-stl.zip",
+   "All pieces as STL files (for other slicers)"
+  ]
+ ],
+ "notes": [
+  "Every grey piece has its number pressed into a flat side, e.g. 3-02 = layer 3, piece 2 (piece 6-07 has no number: it is the small curved piece in layer 6).",
+  "Pins: big pins go in the big holes, small pins in the small holes. A tiny drop of glue makes it permanent.",
+  "Supports are turned on in the print file for the few pieces that need them."
+ ]
+}
