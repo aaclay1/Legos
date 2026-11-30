@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our LEGO Builds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141518);--card:light-dark(#f3f4f6,#1d1f24);--ink:light-dark(#16181c,#eef0f3);--mute:light-dark(#5b6270,#a3aab6);--yel:#ffcf00;--red:#d01012;--blue:#0055bf}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,system-ui,sans-serif}
+header{background:var(--yel);color:#16181c;padding:clamp(28px,5vw,56px) max(5vw,16px) 0;position:relative}
+.studs{display:flex;gap:14px;margin-bottom:22px}.studs i{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff7c2,#ffcf00 55%,#d9a900);box-shadow:0 3px 0 #b88f00}
+.studs i:nth-child(2){background:radial-gradient(circle at 35% 30%,#ff8a8a,#d01012 55%,#9c0b0d);box-shadow:0 3px 0 #7a0809}
+.studs i:nth-child(3){background:radial-gradient(circle at 35% 30%,#8fb8ff,#0055bf 55%,#003f8f);box-shadow:0 3px 0 #002f6b}
+h1{font-size:clamp(40px,7vw,72px);font-weight:800;line-height:1;margin:0}
+header p{font-size:20px;margin:10px 0 0;max-width:40ch;padding-bottom:36px}
+.wrap{max-width:1240px;margin:0 auto}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+h2{font-size:28px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--card);border-radius:18px;overflow:hidden;color:inherit;text-decoration:none;border:3px solid transparent;transition:transform .15s,border-color .15s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--red);outline:none}
+.card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;display:block}
+.card .body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:26px;margin:0;font-weight:800}
+.card p{margin:0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
+.tags span{background:var(--bg);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500}
+.go{margin-top:12px;align-self:start;background:var(--red);color:#fff;font-weight:800;padding:10px 18px;border-radius:12px}
+.soon{border:3px dashed var(--mute);background:transparent;justify-content:center;align-items:center;text-align:center;min-height:260px;color:var(--mute);padding:20px}
+.soon b{font-size:40px;line-height:1}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style></head><body>
+<header><div class="wrap"><div class="studs"><i></i><i></i><i></i></div><h1>Our LEGO Builds</h1><p>Pick a project to see the step-by-step instructions and get the files to 3D print the pieces.</p></div></header>
+<main><div class="wrap"><h2>Projects</h2><div class="grid" id="grid"></div></div></main>
+<script>
+(async()=>{
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const g=document.getElementById('grid');
+let list=[];try{list=await (await fetch('projects.json')).json()}catch(e){g.innerHTML='<p>Could not load the project list.</p>';return}
+g.innerHTML=list.map(p=>{const s=String(p.slug).replace(/[^a-z0-9-]/gi,'');return `<a class="card" href="guide.html?p=${s}">
+<img src="projects/${s}/thumb.png" alt="${esc(p.title)} model">
+<div class="body"><h3>${esc(p.title)}</h3><p>${esc(p.blurb)}</p>
+<div class="tags"><span>${p.pieces|0} pieces</span><span>${esc(p.size)}</span><span>${esc(p.level)}</span></div><span class="go">Build it &rarr;</span></div></a>`}).join('')
++`<div class="card soon"><b>+</b><p>More builds coming soon!</p></div>`;
+})();
+</script></body></html>
