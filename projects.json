@@ -7,5 +7,14 @@
     "size": "20 cm tall",
     "level": "Big build",
     "added": "2026-11-30"
+  },
+  {
+    "slug": "brown-cat",
+    "title": "Brown Cat",
+    "blurb": "A tough little kitty with a tan face, angry eyebrows and a fangy grin.",
+    "pieces": 687,
+    "size": "16.5 cm tall",
+    "level": "Big build",
+    "added": "2026-11-30"
   }
 ]

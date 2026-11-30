@@ -26,3 +26,4 @@ Hosted on Hostinger at legos.claysites.com, deployed from this repo. The pages l
 | Project | Pieces | Added |
 |---|---|---|
 | Grey Cat | 611 | 2026-11-30 |
+| Brown Cat | 687 | 2026-11-30 |
